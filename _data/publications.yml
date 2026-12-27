@@ -1,5 +1,11 @@
 main:
 
+  - title: "Hidden Convexity in Queueing Models"
+    authors: Xin Chen, Linwei Xin, <strong>Minda Zhao</strong> (alphabetic order)
+    conference: Accepted for publication in Operations Research
+    arxiv: https://arxiv.org/abs/2511.03955
+    ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5709506
+
   - title: "Stochastic Steffensen Method"
     authors: <strong>Minda Zhao</strong>, Zehua Lai, Lek-Heng Lim
     conference: Computational Optimization and Applications, vol. 89, no. 1, pp. 1-32, 2024
